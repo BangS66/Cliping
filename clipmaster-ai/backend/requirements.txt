@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+moviepy
+pytube
+scenedetect[opencv]
+openai-whisper
+python-multipart
+jinja2
+sqlalchemy
